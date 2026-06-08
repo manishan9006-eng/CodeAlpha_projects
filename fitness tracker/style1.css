@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    /* CHANGE COLOR THEME HERE */
+    background:linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+    );
+
+    transition:0.5s;
+}
+
+.container{
+    width:90%;
+    max-width:600px;
+}
+
+h1{
+    text-align:center;
+    color:white;
+    margin-bottom:25px;
+}
+
+.quote-card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    color:white;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+#emoji{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+#quote{
+    font-size:22px;
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+#author{
+    margin-bottom:20px;
+}
+
+#counter{
+    margin-bottom:20px;
+    opacity:0.8;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+    margin:5px;
+    font-size:16px;
+}
+
+#newQuoteBtn{
+    background:white;
+}
+
+#themeBtn{
+    background:#222;
+    color:white;
+}
+
+footer{
+    margin-top:20px;
+    color:white;
+}
+
+.dark{
+    background:linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b
+    );
+}

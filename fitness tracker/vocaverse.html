@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VocaVerse</title>
+<link rel="stylesheet" href="VocaVerse.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌍 VocaVerse</h1>
+<p class="subtitle">Learn New Words Every Day</p>
+
+<!-- Dashboard -->
+
+<div class="dashboard">
+
+<div class="card">
+<h3>📚 Words Learned</h3>
+<p id="wordCount">0</p>
+</div>
+
+<div class="card">
+<h3>🏆 Quiz Score</h3>
+<p id="score">0</p>
+</div>
+
+<div class="card">
+<h3>🎯 Progress</h3>
+<p id="progressPercent">0%</p>
+</div>
+
+</div>
+
+<!-- Progress -->
+
+<div class="glass-card">
+
+<h2>Learning Progress</h2>
+
+<div class="progress-container">
+<div id="progressBar"></div>
+</div>
+
+<p id="progressText">
+Start Learning!
+</p>
+
+</div>
+
+<!-- Flashcard -->
+
+<div class="glass-card">
+
+<h2>Vocabulary Flashcard</h2>
+
+<p id="word">Hello</p>
+
+<p id="translation" class="hidden">
+Vanakkam
+</p>
+
+<button id="showBtn">
+Show Translation
+</button>
+
+<div class="nav-buttons">
+
+<button id="prevBtn">
+⬅ Previous
+</button>
+
+<button id="nextBtn">
+Next ➡
+</button>
+
+</div>
+
+</div>
+
+<!-- Quiz -->
+
+<div class="glass-card">
+
+<h2>Quick Quiz</h2>
+
+<p id="quizQuestion">
+Translate: Hello
+</p>
+
+<input
+type="text"
+id="quizAnswer"
+placeholder="Type your answer">
+
+<button id="checkBtn">
+Check Answer
+</button>
+
+<p id="quizResult"></p>
+
+</div>
+
+</div>
+
+<footer>
+Created by Manisha Shree
+</footer>
+
+<script src="VocaVerse.js"></script>
+
+</body>
+</html>

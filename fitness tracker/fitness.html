@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitPulse Dashboard</title>
+<link rel="stylesheet" href="fitness.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🏋️ FitPulse Dashboard</h1>
+    <p class="subtitle">Track • Improve • Achieve</p>
+
+    <!-- Dashboard Cards -->
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🏃 Activities</h3>
+            <p id="activityCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>🔥 Calories</h3>
+            <p id="totalCalories">0</p>
+        </div>
+
+        <div class="card">
+            <h3>🎯 Goal</h3>
+            <p id="goalPercent">0%</p>
+        </div>
+
+        <div class="card">
+            <h3>⚖️ BMI</h3>
+            <p id="bmiResult">--</p>
+        </div>
+
+    </div>
+
+    <!-- Add Activity -->
+
+    <div class="glass-card">
+
+        <h2>Add Activity</h2>
+
+        <input
+        type="text"
+        id="activity"
+        placeholder="Exercise Name">
+
+        <input
+        type="number"
+        id="duration"
+        placeholder="Duration (Minutes)">
+
+        <input
+        type="number"
+        id="calories"
+        placeholder="Calories Burned">
+
+        <button id="addBtn">
+            Add Activity
+        </button>
+
+    </div>
+
+    <!-- Progress -->
+
+    <div class="glass-card">
+
+        <h2>Daily Goal Progress</h2>
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <p id="progressText">
+            Goal: 500 Calories
+        </p>
+
+        <p id="motivation">
+            🚀 Start your fitness journey today!
+        </p>
+
+    </div>
+
+    <!-- Activity List -->
+
+    <div class="glass-card">
+
+        <h2>Today's Activities</h2>
+
+        <ul id="activityList"></ul>
+
+    </div>
+
+    <!-- BMI Calculator -->
+
+    <div class="glass-card">
+
+        <h2>BMI Calculator</h2>
+
+        <input
+        type="number"
+        id="height"
+        placeholder="Height (cm)">
+
+        <input
+        type="number"
+        id="weight"
+        placeholder="Weight (kg)">
+
+        <button id="bmiBtn">
+            Calculate BMI
+        </button>
+
+        <p id="bmiStatus"></p>
+
+    </div>
+
+</div>
+
+<footer>
+    Created by Manisha Shree
+</footer>
+
+<script src="fitness.js"></script>
+
+</body>
+</html>
